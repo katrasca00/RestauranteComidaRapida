@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenido</title>
+    <link rel="stylesheet" type="text/css" href="../CSS1/Estiloscontactenos.css">
+</head>
+<body>
+    
+    <header>
+        <h1>QuickBite express </h1>
+    </header>
+  
+    <nav>
+        <a href="index.php">
+            <button>Volver</button>
+        </a>
+    </nav>
+
+    <div class="contact-container">
+        <h2>Contáctenos</h2>
+        <form action="enviar_formulario.php" method="POST">
+            <div class="form-group">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="form-group">
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+            <label for="asunto">Asunto:</label>
+            <input type="text" id="asunto" name="asunto" required>
+            </div>
+
+            <div class="form-group">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+            </div>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </div>
+</body>
+</html>
